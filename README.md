@@ -1,5 +1,9 @@
 # Mean-Field Model Predictive Control for Serverless Workloads
 
+## 紹介動画
+
+https://github.com/user-attachments/assets/71850eb1-dae0-49e1-a7a6-f36d2eabb21c
+
 ## 日本語
 
 本プロジェクトは、バースト性のある本番由来サーバーレス負荷に対する容量制御を評価する、独立したシミュレーション研究です。Gaussian Process による需要予測、mean-field キューモデル、有限台数サーバーのキューシミュレーションを組み合わせています。Docker を使って解析環境を再現できます。
