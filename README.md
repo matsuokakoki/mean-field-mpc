@@ -2,7 +2,7 @@
 
 ## 紹介動画
 
-https://github.com/user-attachments/assets/71850eb1-dae0-49e1-a7a6-f36d2eabb21c
+https://github.com/user-attachments/assets/6e2ee0ab-8398-4d7a-9424-928d96e94ae6
 
 ## 日本語
 
